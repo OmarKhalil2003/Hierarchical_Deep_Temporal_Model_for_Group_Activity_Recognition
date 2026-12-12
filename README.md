@@ -5,7 +5,7 @@
 <h1 align="center">Group Activity Recognition</h1>
 
 <p align="center">
-  <strong>Omar Khalil</strong> · A modern PyTorch implementation of the <strong>CVPR 2016 paper</strong>, <a href="https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Ibrahim_A_Hierarchical_Deep_CVPR_2016_paper.pdf"><em>A Hierarchical Deep Temporal Model for Group Activity Recognition</em></a> by <strong>Ibrahim et al.</strong>
+ · A modern PyTorch implementation of the <strong>CVPR 2016 paper</strong>, <a href="https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Ibrahim_A_Hierarchical_Deep_CVPR_2016_paper.pdf"><em>A Hierarchical Deep Temporal Model for Group Activity Recognition</em></a> by <strong>Ibrahim et al.</strong>
   This approach leverages a two-stage LSTM architecture to effectively model and recognize group activities by capturing both individual actions and group-level temporal dynamics.
 </p>
 
@@ -235,4 +235,4 @@ By contrast, processing players from each team independently prior to concatenat
 
 ## Acknowledgements
 
-This project builds on the PyTorch reimplementation by Husamettin Yilmaz and the original CVPR 2016 work by Ibrahim et al. Dataset: Volleyball Dataset (Ibrahim et al.) with tracking annotations by Sendo & Ukita (MVA 2019).
+This project builds on the PyTorch reimplementation and the original CVPR 2016 work by Ibrahim et al. Dataset: Volleyball Dataset (Ibrahim et al.) with tracking annotations by Sendo & Ukita (MVA 2019).
